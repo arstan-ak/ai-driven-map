@@ -18,11 +18,11 @@ MapLibre GL.
 ## Запуск
 
 ```bash
-yarn install
-yarn dev          # http://localhost:5173
-yarn test         # vitest
-yarn validate     # typecheck + eslint + prettier + tests
-yarn build
+npm install
+npm run dev       # http://localhost:5173
+npm test          # vitest
+npm run validate  # typecheck + eslint + prettier + tests
+npm run build
 ```
 
 Стресс-режим: открыть `/?layers=150` (можно любое число до 1000).

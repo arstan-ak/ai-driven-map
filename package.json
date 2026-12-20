@@ -3,7 +3,6 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "packageManager": "yarn@1.22.22",
   "engines": {
     "node": ">=22.12.0"
   },
@@ -17,7 +16,7 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "validate": "yarn typecheck && yarn lint && yarn format:check && yarn test",
+    "validate": "npm run typecheck && npm run lint && npm run format:check && npm test",
     "prepare": "husky"
   },
   "lint-staged": {
